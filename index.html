@@ -1,0 +1,762 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Краще для України</title>
+<meta name="description" content="Конкретні пропозиції, як зробити життя в Україні кращим: проблема, рішення по кроках і цифри, які можна перевірити. Незалежний громадський проєкт.">
+<meta name="theme-color" content="#0057B7">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://betterforukraine.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:site_name" content="Краще для України">
+<meta property="og:title" content="Краще для України">
+<meta property="og:description" content="Конкретні пропозиції, як зробити життя в Україні кращим: проблема, рішення по кроках і цифри, які можна перевірити. Незалежний громадський проєкт.">
+<meta property="og:url" content="https://betterforukraine.com/">
+<meta property="og:image" content="https://betterforukraine.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Краще для України. Будуємо країну, де хочеться жити.">
+<meta name="twitter:card" content="summary_large_image">
+<script>window.SITE_PUBLIC = {"jar": "https://send.monobank.ua/jar/d7c9NaC51", "form": "https://docs.google.com/forms/d/e/1FAIpQLScHCyEDlth7AA3owfZpkSyy4RAV2s2iKMQDXzgIJn1A6OoaEA/viewform"};</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Unbounded:wght@600;700&display=swap">
+<style>
+/* Layout: a public register of proposals under a sunrise. The masthead reads the flag as a landscape: blue sky, yellow field, a sun coming up. Below it, numbered proposal sheets on warm paper; one proposal opens as a full sheet with its calculator. Flag blue (#0057B7) carries action, flag yellow (#FFD700) carries warmth and highlights, green appears only for "done". */
+:root{
+  --paper:#FBF8EF; --sheet:#FFFFFF; --ink:#0E2240; --muted:#4F5D74; --line:#E6DFCB;
+  --blue:#0057B7; --blue-fill:#0057B7; --on-blue:#FFFFFF; --blue-soft:#EAF1FB;
+  --yellow:#FFD700; --on-yellow:#1C1600; --yellow-soft:#FFF6CF; --yellow-line:#EBCF4F;
+  --leaf:#2E7D4F; --leaf-soft:#E3F3E9; --warn:#A6461A;
+  --sky-top:#0057B7; --sky-low:#2F82DD; --field-back:#FFE55C; --field:#FFD700; --sun:#FFF3A8;
+  --shadow:0 1px 2px rgba(14,34,64,.05),0 8px 22px rgba(14,34,64,.06);
+  --f-display:"Unbounded","Onest",system-ui,sans-serif;
+  --f-body:"Onest","Segoe UI",system-ui,-apple-system,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --r:14px;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --paper:#0A1526; --sheet:#112039; --ink:#EEF2F8; --muted:#A5B2C8; --line:#253552;
+  --blue:#86B8FF; --blue-fill:#0057B7; --on-blue:#FFFFFF; --blue-soft:#15294B;
+  --yellow:#FFD700; --on-yellow:#1C1600; --yellow-soft:#24200F; --yellow-line:#5C4D10;
+  --leaf:#6FD39B; --leaf-soft:#11301F; --warn:#F09A6E;
+  --sky-top:#003C80; --sky-low:#0057B7; --field-back:#E6C31A; --field:#FFD700; --sun:#FFEB85;
+  --shadow:none; color-scheme:dark }}
+:root[data-theme="dark"]{
+  --paper:#0A1526; --sheet:#112039; --ink:#EEF2F8; --muted:#A5B2C8; --line:#253552;
+  --blue:#86B8FF; --blue-fill:#0057B7; --on-blue:#FFFFFF; --blue-soft:#15294B;
+  --yellow:#FFD700; --on-yellow:#1C1600; --yellow-soft:#24200F; --yellow-line:#5C4D10;
+  --leaf:#6FD39B; --leaf-soft:#11301F; --warn:#F09A6E;
+  --sky-top:#003C80; --sky-low:#0057B7; --field-back:#E6C31A; --field:#FFD700; --sun:#FFEB85;
+  --shadow:none; color-scheme:dark }
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 56px}
+.wrap{max-width:860px;margin:0 auto}
+h1,h2,h3{margin:0;line-height:1.2;text-wrap:balance}
+p{margin:0}
+ul,ol{margin:0;padding-left:1.15em}
+li{margin:.2em 0}
+a{color:var(--blue)}
+button,input,textarea,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:6px}
+.mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+.muted{color:var(--muted)}
+.small{font-size:14.5px}
+.label{font-family:var(--f-mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+mark{background:var(--yellow);color:var(--on-yellow);padding:0 .15em;border-radius:2px}
+
+/* masthead: sky, field, sun */
+.hero{--fh:clamp(60px,11vw,100px);--ss:clamp(96px,20vw,172px);
+  position:relative;overflow:hidden;margin-top:16px;border-radius:26px;color:#FFFFFF;
+  background:linear-gradient(180deg,var(--sky-top) 0%,var(--sky-top) 35%,var(--sky-low) 100%);
+  padding:clamp(22px,5vw,40px) clamp(18px,4.5vw,42px) calc(var(--fh) + 36px);display:grid;gap:12px;isolation:isolate}
+.hero .sundisc{position:absolute;z-index:-1;right:clamp(14px,9%,96px);bottom:calc(var(--fh)*.42 - var(--ss)*.46);width:var(--ss);aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle,var(--sun) 0 44%,var(--yellow) 45% 55%,rgba(255,255,255,.16) 56% 70%,transparent 71%)}
+.hero .sundisc::before{content:"";position:absolute;inset:-45%;border-radius:50%;
+  background:repeating-conic-gradient(from 4deg,rgba(255,255,255,.16) 0 5deg,transparent 5deg 18deg);
+  -webkit-mask:radial-gradient(circle,#000 28%,transparent 68%);mask:radial-gradient(circle,#000 28%,transparent 68%)}
+.hero svg.field{position:absolute;z-index:-1;left:0;bottom:0;width:100%;height:var(--fh);display:block}
+.hero .fb{fill:var(--field-back)} .hero .ff{fill:var(--field)}
+.hero .reg{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.hero .label{color:rgba(255,255,255,.86)}
+.hero h1{font-family:var(--f-display);font-weight:700;font-size:clamp(31px,7.4vw,56px);letter-spacing:-.015em;color:#FFFFFF}
+.hero h1 span{color:var(--yellow)}
+.hero .tag{font-size:clamp(18px,3.4vw,21px);font-weight:700}
+.hero .lede{max-width:52ch;font-size:17.5px;color:rgba(255,255,255,.94)}
+.hero .row{margin-top:6px}
+.hero :focus-visible{outline-color:var(--yellow)}
+.how{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0 28px}
+.how div{font-size:15px;min-width:0;display:grid;gap:2px;align-content:start}
+.how b{display:flex;align-items:center;gap:8px;font-family:var(--f-mono);font-size:12.5px;letter-spacing:.06em;color:var(--blue);font-weight:600}
+.how b i{font-style:normal;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--yellow);color:var(--on-yellow);font-size:12.5px;flex:none}
+@media (max-width:640px){.how{grid-template-columns:1fr 1fr}}
+
+/* list */
+.section-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:6px 0 12px;flex-wrap:wrap}
+.section-h h2{font-size:23px;font-weight:700}
+.list{display:grid;gap:14px}
+.card{background:var(--sheet);border:1px solid var(--line);border-radius:var(--r);padding:18px clamp(16px,3vw,24px);display:grid;gap:10px;min-width:0;position:relative;box-shadow:var(--shadow)}
+.no{font-family:var(--f-mono);font-weight:600;font-size:13px;background:var(--yellow);color:var(--on-yellow);border-radius:999px;padding:1px 11px;justify-self:start;width:fit-content}
+.card h3{font-size:clamp(19px,3.6vw,23px);font-weight:700}
+.card h3 a{color:inherit;text-decoration:none}
+.card h3 a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:var(--yellow)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:14px;color:var(--muted)}
+.chip{font-family:var(--f-mono);font-size:12px;border:1px solid var(--line);border-radius:999px;padding:1px 10px;color:var(--ink);background:var(--paper)}
+.chip.st{border-color:var(--blue);color:var(--blue);background:var(--blue-soft)}
+.chip.st[data-s="Ідея"]{border-color:var(--yellow-line);color:var(--ink);background:var(--yellow-soft)}
+.chip.st[data-s="Втілено"]{border-color:var(--leaf);color:var(--leaf);background:var(--leaf-soft)}
+.chip.draft{border-style:dashed}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.btn{border:1px solid var(--line);background:var(--sheet);border-radius:999px;padding:7px 16px;cursor:pointer;font-size:15px;font-weight:600;text-decoration:none;color:var(--ink);display:inline-flex;gap:8px;align-items:center;line-height:1.3}
+.btn:hover{border-color:var(--ink)}
+.btn.primary{background:var(--blue-fill);border-color:var(--blue-fill);color:var(--on-blue)}
+.btn.primary:hover{border-color:var(--ink)}
+.btn.sun{background:var(--yellow);border-color:var(--yellow);color:var(--on-yellow);font-weight:700}
+.btn.sun:hover{border-color:var(--on-yellow)}
+.btn.glass{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.65);color:#FFFFFF}
+.btn.glass:hover{background:rgba(255,255,255,.2);border-color:#FFFFFF}
+.btn.vote[aria-pressed="true"]{background:var(--yellow);border-color:var(--yellow);color:var(--on-yellow)}
+.btn .n{font-family:var(--f-mono);font-size:13px}
+.btn:disabled{opacity:.55;cursor:default}
+
+/* post sheet */
+.sheet{background:var(--sheet);border:1px solid var(--line);border-radius:var(--r);padding:clamp(18px,4vw,36px);display:grid;gap:18px;min-width:0;box-shadow:var(--shadow)}
+.sheet .head{display:grid;gap:10px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.sheet h2.title{font-size:clamp(26px,5.5vw,38px);font-weight:800;letter-spacing:-.01em}
+.sheet .lead{font-size:19px;max-width:62ch}
+.blk{display:grid;gap:8px;min-width:0}
+.blk h3{font-size:19px;font-weight:700;margin-top:6px}
+.blk p,.blk li{max-width:66ch}
+.steps{list-style:none;padding:0;display:grid;gap:10px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:2.1em 1fr;gap:10px;max-width:none}
+.steps li::before{counter-increment:s;content:counter(s);font-family:var(--f-mono);font-weight:600;font-size:14px;color:var(--on-yellow);background:var(--yellow);border-radius:50%;width:1.85em;height:1.85em;display:grid;place-items:center}
+.sources{display:grid;gap:4px;font-size:14px;color:var(--muted)}
+.sources a{color:inherit;overflow-wrap:anywhere}
+.back{display:inline-block;margin-bottom:14px;font-size:15px}
+
+/* calculator */
+.calc{border:2px solid var(--blue-fill);border-radius:var(--r);padding:16px;display:grid;gap:12px;background:var(--blue-soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.grid label{display:grid;gap:4px;font-size:14px;color:var(--muted);min-width:0}
+.inp{border:1px solid var(--line);border-radius:10px;padding:7px 10px;background:var(--sheet);color:var(--ink);width:100%;min-width:0;font-size:16px}
+textarea.inp{min-height:90px;resize:vertical;line-height:1.5}
+.out{background:var(--sheet);border-radius:10px;padding:12px 14px;display:grid;gap:6px}
+.out .big{font-family:var(--f-mono);font-weight:600;font-size:20px}
+.out dl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;margin:0}
+.out dt{color:var(--muted);font-size:15px}
+.out dd{margin:0;text-align:right;font-family:var(--f-mono);font-variant-numeric:tabular-nums;font-weight:600}
+.out .note{font-size:15px}
+@media (max-width:480px){ .out dl{grid-template-columns:1fr;gap:0} .out dd{text-align:left;margin-bottom:8px} .out .big{font-size:18px} }
+
+/* support: funds and the project jar */
+.panel.give{background:var(--yellow-soft);border-color:var(--yellow-line)}
+.give .lines{display:grid;gap:2px;max-width:62ch}
+.funds{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,232px),1fr));gap:10px}
+.fund{background:var(--sheet);border:1px solid var(--line);border-radius:12px;padding:14px;display:grid;gap:6px;align-content:start;min-width:0}
+.fund b{font-size:17px;line-height:1.3}
+.fund .what{font-size:15px}
+.fund .dom{font-family:var(--f-mono);font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.fund .btn{justify-self:start;margin-top:4px}
+.fund.own{border:2px solid var(--blue-fill)}
+.safe{font-size:14.5px;border-left:4px solid var(--blue-fill);padding:2px 0 2px 10px}
+details.jar{border-top:1px dashed var(--yellow-line);padding-top:10px}
+details.jar summary{cursor:pointer;font-weight:600;font-size:15px}
+details.jar .form{margin-top:10px}
+.strip{margin-top:16px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;background:var(--yellow-soft);border:1px solid var(--yellow-line);border-radius:var(--r);padding:14px 18px}
+.strip p{max-width:48ch}
+
+/* panels */
+.panel{background:var(--sheet);border:1px solid var(--line);border-radius:var(--r);padding:18px clamp(16px,3vw,24px);display:grid;gap:12px;margin-top:26px;box-shadow:var(--shadow);scroll-margin-top:12px}
+.panel h2{font-size:21px;font-weight:700}
+.form{display:grid;gap:10px}
+.form label{display:grid;gap:4px;font-size:14px;color:var(--muted)}
+.msg{font-size:15px}
+.msg.ok{color:var(--leaf)}
+.msg.err{color:var(--warn)}
+.idea{border-top:1px solid var(--line);padding-top:10px;display:grid;gap:4px}
+.idea b{font-weight:600}
+.empty{border:1px dashed var(--line);border-radius:var(--r);padding:18px;color:var(--muted);font-size:15.5px}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--muted);display:grid;gap:6px}
+.flagline{width:56px;height:8px;border-radius:4px;background:linear-gradient(180deg,var(--blue-fill) 0 50%,var(--yellow) 50% 100%)}
+.toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--paper);padding:8px 14px;border-radius:10px;font-size:14.5px;z-index:20;max-width:calc(100% - 32px)}
+@media (prefers-reduced-motion: no-preference){ .card,.sheet,.btn{transition:border-color .15s,background-color .15s} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="sundisc" aria-hidden="true"></div>
+    <svg class="field" viewBox="0 0 800 100" preserveAspectRatio="none" aria-hidden="true"><path class="fb" d="M0 46 C160 18 330 20 470 40 S700 62 800 30 L800 100 L0 100 Z"/><path class="ff" d="M0 66 C200 42 420 52 560 66 S740 80 800 60 L800 100 L0 100 Z"/></svg>
+    <div class="reg"><span class="label">Реєстр пропозицій</span><span class="label" id="count-line">Пропозицій: 1</span></div>
+    <h1><span>Краще</span> для України</h1>
+    <p class="tag">Будуємо країну, де хочеться жити.</p>
+    <p class="lede">Конкретні пропозиції, як зробити життя в Україні кращим. Кожна має проблему, рішення по кроках і цифри, які можна перевірити.</p>
+    <div class="row"><a class="btn sun" href="#pidtrymaty">Підтримати</a><a class="btn glass" href="#zaproponuvaty">Запропонувати ідею</a></div>
+  </header>
+  <div class="how" aria-label="Як це працює">
+    <div><b><i>1</i>ЧИТАЙТЕ</b>Кожна пропозиція на одній сторінці.</div>
+    <div><b><i>2</i>ПІДТРИМУЙТЕ</b>Кнопка «Підтримую» під кожною.</div>
+    <div><b><i>3</i>КОМЕНТУЙТЕ</b>Будь-який абзац, через коментарі.</div>
+    <div><b><i>4</i>ПРОПОНУЙТЕ</b>Свою ідею, у формі внизу.</div>
+  </div>
+  <main id="app" aria-live="polite"></main>
+  <footer>
+    <div class="flagline" aria-hidden="true"></div>
+    <p>Незалежний громадський проєкт. Не є державним ресурсом і не говорить від імені держави.</p>
+    <p>Факти мають дату й джерело. Пропозиції — це думка авторів.</p>
+    <p>Фонди в розділі «Підтримати» не пов'язані з проєктом. Гроші йдуть напряму їм.</p>
+  </footer>
+</div>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+/* ---------- published posts (the page's own record) ---------- */
+const SEED = [
+{
+  id:"ukryttia-kvartal", no:1, status:"Пропозиція", topic:"Безпека · Малий бізнес", date:"2026-11-30",
+  title:"Одне укриття на квартал",
+  summary:"Вимогу щодо укриттів переклали на малий бізнес. Пропозиція: держава бере найдорожче — котлован, сусідні заклади будують одне спільне укриття, громада дає місце.",
+  blocks:[
+    {t:"h", x:"Проблема"},
+    {t:"p", x:"Держава вимагає, щоб під час тривоги людей у закладі було де сховати."},
+    {t:"p", x:"Але будувати укриття мусить сам бізнес, за свої гроші. Державних грошей на це в нових правилах немає."},
+    {t:"p", x:"Для кав'ярні, крамниці чи салону власне укриття — це гроші, яких немає."},
+    {t:"p", x:"Так відповідальність переклали на малий бізнес, який і так ледве тримається."},
+    {t:"h", x:"Що діє зараз (станом на 30 листопада 2026)"},
+    {t:"list", items:[
+      "Кабмін змінив правила 26 листопада 2026 року: зміни до постанов № 1092 і № 138.",
+      "До 4 червня 2027 року бізнес без укриття може працювати під час «жовтої» тривоги. Потрібні згода працівників і заходи безпеки.",
+      "З 5 червня 2027 року все залежить від найбільшої кількості людей одночасно: працівники й відвідувачі разом.",
+      "До 20 людей: укриття не обов'язкове.",
+      "Від 21 до 99 людей: укриття, безпечний простір або, за умов, найзахищеніша внутрішня кімната.",
+      "Від 100 людей: доступ до готового укриття для всіх.",
+      "Відстань пішки до укриття: до 300 м від будинків на 3 поверхи й вище, до 500 м від нижчих.",
+      "Кілька бізнесів можуть користуватися одним укриттям. Домовленість має бути письмова.",
+      "Для «червоної» тривоги правила не змінилися.",
+      "Державних грошей на будівництво укриттів у змінах немає."
+    ]},
+    {t:"h", x:"Спершу питання: кого і від чого захищаємо?"},
+    {t:"list", items:[
+      "Скільки хвилин є після тривоги. Балістика долітає до Києва за 2–4 хвилини. Для Харкова — 1–2 хвилини, за оцінкою автора.",
+      "Скільки людей одночасно. Рахуємо найбільший потік: вечір четверга чи п'ятниці, працівники й відвідувачі разом.",
+      "Від чого саме. Мінімальне укриття захищає від уламків. Від прямого удару балістики воно не захищає."
+    ]},
+    {t:"h", x:"Що може зробити держава"},
+    {t:"steps", items:[
+      {b:"«Є котлован».", x:"Котлован — найдорожча й найскладніша частина. Її бере на себе держава: бізнеси стають у чергу, держава копає."},
+      {b:"Державний цех на дві речі.", x:"Мобільні укриття й модульні будиночки. З дотацією, якщо треба, дешевше за імпорт, і з робочими місцями в Україні."},
+      {b:"Мінімальне укриття в один клік.", x:"Світло, вода, захист від уламків. Усе краще — вибір самого бізнесу."},
+      {b:"Організувати, а не перекласти.", x:"Якщо держава не може збудувати для всіх, вона дає найдешевший і найпростіший шлях виконати вимоги."}
+    ]},
+    {t:"h", x:"Що можуть зробити бізнеси разом"},
+    {t:"steps", items:[
+      {b:"Об'єднатися із сусідами.", x:"Кав'ярня, аптека, салон і СТО на одній вулиці будують одне укриття, а не кожен своє."},
+      {b:"Рахувати спільний пік.", x:"Сім закладів по 15 людей — це близько 100. Будувати на 150, із запасом."},
+      {b:"Збудувати поруч.", x:"Таке укриття, до якого всі встигнуть дійти за ті хвилини, що дає загроза."},
+      {b:"Домовитися письмово.", x:"Правила дозволяють спільне укриття за письмовою домовленістю. У ній: хто скільки платить, хто відчиняє вночі, хто утримує."}
+    ]},
+    {t:"h", x:"Що може зробити громада"},
+    {t:"steps", items:[
+      {b:"Дати місце.", x:"Ділянку або підвал комунальної будівлі під спільне укриття."},
+      {b:"Скласти карту кварталів.", x:"Де заклади без укриття і де їм найближче збудувати спільне."},
+      {b:"Звести сусідів разом.", x:"Одна зустріч для всіх закладів кварталу: порахувати пік, обрати місце, стати в чергу «Є котлован»."}
+    ]},
+    {t:"h", x:"Порахуйте свій квартал"},
+    {t:"calc"},
+    {t:"h", x:"Відкриті питання"},
+    {t:"list", items:[
+      "Хвилини чи метри? Зараз правило рахує метри: 300 або 500. Але за 1 хвилину люди не пройдуть 300 м. Варіанти: лишити метри · рахувати хвилини · брати те, що коротше.",
+      "Кому належить спільне укриття? Правила дозволяють ділитися, але не кажуть, хто його відкриває вночі й утримує. Варіанти: один заклад, інші платять оренду · спільне об'єднання бізнесів · громада, а бізнеси співфінансують.",
+      "Звідки гроші на «Є котлован»? Варіанти: державний бюджет · кошти міжнародних партнерів на відбудову · пільговий кредит, який гасять бізнеси."
+    ]},
+    {t:"src", items:[
+      ["Polemika: Кабмін змінив правила роботи бізнесу під час тривоги","https://polemika.com.ua/ekonomika/2026/11/27/164843/","27.11.2026"],
+      ["РБК-Україна: бізнес зможе працювати без укриттів до 4 червня 2027","https://www.rbc.ua/rus/news/biznes-zmozhe-pratsyuvati-ukrittiv-pid-chas-1795627549.html","25.11.2026"],
+      ["Мінфін: малий бізнес просить Кабмін змінити правила","https://minfin.com.ua/ua/2026/10/24/184186322/","24.10.2026"],
+      ["LIGA.net: постанова № 1092 і малий бізнес","https://biz.liga.net/ua/smes/article/ukryttia-abo-zakryttia-chomu-ukrainskyy-biznes-opynyvsia-pid-zahrozoiu-cherez-postanovu-1092","29.10.2026"],
+      ["LIGA.net: балістика долітає до Києва за 2–4 хвилини","https://news.liga.net/ua/war/news/balistyka-dolitaie-za-dvi-chotyry-khvylyny-flesh-poiasnyv-chomu-tryvoha-inodi-zapizniuietsia","15.07.2026"],
+      ["Телеграф: скільки коштує будівництво укриттів","https://news.telegraf.com.ua/ukr/ukraina/5946884-derzhava-samotuzhki-ne-vityagne-v-agenstvi-z-vidnovlennya-poyasnili-skilki-koshtue-budivnitstvo-ukrittiv","дата не вказана"]
+    ]}
+  ]
+},
+{
+  id:"shkola-i-kvartal", no:2, status:"Пропозиція", topic:"Безпека · Освіта · Малий бізнес", date:"2026-11-30",
+  title:"Одне укриття: зранку школа, увечері квартал",
+  summary:"Школа й сусідні заклади будують одне укриття з двома зонами. Удень у ньому школа, увечері — люди з кав'ярень і крамниць. Місць треба менше, ніж для двох окремих укриттів.",
+  blocks:[
+    {t:"p", x:"Продовжує пропозицію № 1 «Одне укриття на квартал»."},
+    {t:"h", x:"Проблема"},
+    {t:"p", x:"Очне навчання потребує укриття поруч."},
+    {t:"p", x:"З 5 червня 2027 року укриття потрібне й більшості бізнесів (див. пропозицію № 1)."},
+    {t:"p", x:"Школа користується укриттям удень у будні. Увечері й у вихідні воно порожнє. А в кав'ярень і крамниць пік саме ввечері."},
+    {t:"p", x:"Два окремі укриття, для школи і для кварталу, — це подвійні гроші й подвійне будівництво."},
+    {t:"h", x:"Що діє зараз (станом на 30 листопада 2026)"},
+    {t:"list", items:[
+      "На 1 вересня 2026 року в Україні 11 940 шкіл. Очно працюють понад 8 000, змішано — понад 2 211, дистанційно — 1 306.",
+      "Понад 82 % шкіл, що працюють очно, мають власне укриття або доступ до іншого.",
+      "На шкільні укриття у 2026 році держава дала 5 млрд грн. За 2023–2026 роки — майже 20 млрд грн.",
+      "У вересні 2026 року добудували ще 15 підземних шкіл і укриттів: 4 980 місць.",
+      "Великі шкільні укриття в Києві коштують 200–300 млн грн за даними Prozorro. Вони вміщують від 300–400 до 1 000 людей.",
+      "Без сертифіката готовності укриття закрите для мешканців і його немає на мапі укриттів. У Києві в липні 2026 року з 9 збудованих шкільних укриттів прийняли лише 3.",
+      "З 23 жовтня 2026 року під час очних уроків шкільне укриття — лише для учнів і вчителів.",
+      "Стороннім можна, якщо: є вільні місця, діти в окремій зоні, їхня безпека гарантована. Або за окремим рішенням місцевої влади.",
+      "Список шкільних укриттів, відкритих для сторонніх, школа чи засновник публікує на своєму сайті.",
+      "В укриття дитячих садків сторонніх не пускають."
+    ]},
+    {t:"h", x:"Пропозиція крок за кроком"},
+    {t:"steps", items:[
+      {b:"Скласти карту пар.", x:"Громада знаходить школи без укриття і заклади поруч, у межах, які дозволяють правила: 300 або 500 м."},
+      {b:"Порахувати два піки.", x:"Удень: учні й учителі однієї зміни плюс денний потік закладів. Увечері: вечірній пік кварталу."},
+      {b:"Будувати на більший пік, а не на суму.", x:"Увечері школа порожня. Вечірній потік кварталу вміщується в її місця."},
+      {b:"Дві зони, два входи.", x:"Дитяча зона — лише для школи під час уроків. Доросла зона — для працівників і відвідувачів поруч. Діти окремо, як вимагають правила."},
+      {b:"Одне типове рішення громади.", x:"Правила дозволяють пускати сторонніх за окремим рішенням місцевої влади. Громада ухвалює одне рішення для всіх таких укриттів і публікує їхній список."},
+      {b:"Кожен платить за свої місця.", x:"Субвенція на шкільні укриття покриває місця для школи. Заклади доплачують лише за додаткові місця. Це дешевше, ніж власне укриття."},
+      {b:"Сертифікат з першого дня.", x:"Дозволи й приймання — частина проєкту від початку. Без сертифіката укриття не відкриють ні для школи, ні для кварталу."}
+    ]},
+    {t:"h", x:"Порахуйте свою школу і квартал"},
+    {t:"calc", k:"school"},
+    {t:"h", x:"Відкриті питання"},
+    {t:"list", items:[
+      "Хто відчиняє укриття ввечері й у вихідні? Варіанти: школа · управління освіти громади · об'єднання закладів за договором.",
+      "Що робити, коли тривога під час уроків, а дорослих більше, ніж місць у дорослій зоні? Варіанти: більша доросла зона · дорослі йдуть в інше укриття поруч · заклади зменшують денний потік.",
+      "Чи зарахують таке укриття бізнесу як виконання вимог з 5 червня 2027 року? Правила дозволяють спільне укриття за письмовою домовленістю. Про шкільні укриття окремо в них не сказано. Варіанти: уточнити в ДСНС · закріпити в типовому рішенні громади · змінити постанову."
+    ]},
+    {t:"src", items:[
+      ["Слово і Діло: скільки шкіл працюють очно з 1 вересня (дані МОН)","https://www.slovoidilo.ua/2026/09/01/novyna/suspilstvo/mon-rozpovily-skilky-shkil-ukrayini-pracyuvatymut-ochno-1-veresnya","01.09.2026"],
+      ["Слово і Діло: завершили ще 15 підземних шкіл і укриттів","https://www.slovoidilo.ua/2026/09/04/novyna/suspilstvo/ukrayini-zavershyly-budivnycztvo-shhe-15-pidzemnyx-shkil-ta-ukryttiv","04.09.2026"],
+      ["LB.ua: підземні школи по-київськи","https://lb.ua/kyiv/2026/07/28/755066_pidzemni_shkoli_po-kiyivski.html","28.07.2026"],
+      ["ДТКТ: доступ сторонніх до укриттів у школах і садках обмежили","https://news.dtkt.ua/society/community/115842-dostup-storonnix-do-ukrittiv-u-skolax-i-ditsadkax-zaboronili-risennia-kmu","23.10.2026"],
+      ["Polemika: Кабмін змінив правила роботи бізнесу під час тривоги","https://polemika.com.ua/ekonomika/2026/11/27/164843/","27.11.2026"]
+    ]}
+  ]
+}
+];
+const STATUSES = ["Ідея","Пропозиція","Обговорення","Втілено"];
+
+/* ---------- helpers ---------- */
+const $ = (s, r=document) => r.querySelector(s);
+function el(tag, attrs={}, ...kids){
+  const e = document.createElement(tag);
+  for (const [k,v] of Object.entries(attrs)){
+    if (v==null || v===false) continue;
+    if (k==="class") e.className = v; else if (k==="text") e.textContent = v;
+    else if (k.startsWith("on")) e.addEventListener(k.slice(2), v); else e.setAttribute(k, v===true ? "" : v);
+  }
+  for (const c of kids.flat()){ if (c==null || c===false) continue; e.append(c instanceof Node ? c : document.createTextNode(String(c))); }
+  return e;
+}
+const nf = x => Math.round(x).toLocaleString("uk-UA");
+function toast(m){ const t=$("#toast"); t.textContent=m; t.hidden=false; clearTimeout(toast.t); toast.t=setTimeout(()=>t.hidden=true,2400); }
+const safeUrl = u => (typeof u==="string" && /^https:\/\//.test(u)) ? u : null;
+const fmtDate = d => { const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(d||""); return m ? `${m[3]}.${m[2]}.${m[1]}` : (d||""); };
+
+/* ---------- state ---------- */
+/* Public edition: a standalone copy of this page sets window.SITE_PUBLIC = {jar, form} before this script. */
+const PUB = (typeof window!=="undefined" && window.SITE_PUBLIC) || null;
+const S = { dbPosts:{}, votes:{}, uid:null, admin:false, ideas:[], myIdeas:[], names:{}, settings: PUB ? {jar:PUB.jar||""} : {}, dbOK:false };
+let db=null, user=null, comments=null;
+
+function allPosts(){
+  const map = new Map(SEED.map(p=>[p.id,{...p, seed:true}]));
+  for (const [id,p] of Object.entries(S.dbPosts)){
+    if (p && p.deleted) { if (!map.get(id)?.seed) map.delete(id); continue; }
+    if (p && p.title) map.set(id, {...map.get(id), ...p, id, live:!map.get(id)?.seed});
+  }
+  return [...map.values()].sort((a,b)=>(b.no||0)-(a.no||0));
+}
+function voteCount(id){ let n=0; for (const v of Object.values(S.votes)) if (v && v.posts && v.posts[id]===true) n++; return n; }
+function myVote(id){ const v=S.uid && S.votes[S.uid]; return !!(v && v.posts && v.posts[id]===true); }
+
+/* ---------- render ---------- */
+function render(){
+  const app=$("#app"); app.textContent="";
+  const posts=allPosts();
+  $("#count-line").textContent=`Пропозицій: ${posts.length}`;
+  const h=location.hash.replace(/^#/,"");
+  if (h.startsWith("p-")){
+    const p=posts.find(x=>"p-"+x.id===h);
+    if (p){ app.append(renderPost(p)); return; }
+  }
+  if (h==="nova" && S.admin){ app.append(renderEditor(null)); return; }
+  if (h.startsWith("edit-") && S.admin){ const p=posts.find(x=>"edit-"+x.id===h); if (p){ app.append(renderEditor(p)); return; } }
+  app.append(renderHome(posts));
+}
+function voteBtn(p){
+  if (PUB) return null;
+  const on=myVote(p.id), n=voteCount(p.id);
+  return el("button",{class:"btn vote","aria-pressed":String(on),onclick:()=>toggleVote(p.id),title:"Підтримати пропозицію"},
+    on?"Підтримую ✓":"Підтримую", el("span",{class:"n",text:String(n)}));
+}
+function metaRow(p){
+  return el("div",{class:"meta"},
+    el("span",{class:"chip st","data-s":p.status||"Ідея",text:p.status||"Ідея"}),
+    p.topic ? el("span",{text:p.topic}) : null,
+    p.date ? el("span",{class:"mono",text:fmtDate(p.date)}) : null,
+    p.live ? el("span",{class:"chip draft",text:"нове, ще не в сторінці"}) : null);
+}
+function renderHome(posts){
+  const frag=document.createDocumentFragment();
+  const head=el("div",{class:"section-h"}, el("h2",{text:"Пропозиції"}),
+    S.admin ? el("a",{class:"btn primary",href:"#nova"},"Новий пост") : null);
+  frag.append(head);
+  const list=el("div",{class:"list"});
+  posts.forEach(p=>{
+    list.append(el("article",{class:"card","data-comment-target":""},
+      el("div",{class:"no",text:`№ ${p.no||"—"}`}),
+      el("h3",{}, el("a",{href:"#p-"+p.id,text:p.title})),
+      metaRow(p),
+      el("p",{text:p.summary||""}),
+      el("div",{class:"row"}, el("a",{class:"btn",href:"#p-"+p.id},"Читати →"), voteBtn(p))
+    ));
+  });
+  frag.append(list);
+  frag.append(renderGive());
+  frag.append(renderSuggest());
+  if (S.admin) frag.append(renderIdeasAdmin());
+  return frag;
+}
+function renderBlocks(blocks){
+  const out=[];
+  (blocks||[]).forEach(b=>{
+    if (!b) return;
+    if (b.t==="h") out.push(el("div",{class:"blk","data-comment-target":""}, el("h3",{text:b.x})));
+    else if (b.t==="p") out.push(el("div",{class:"blk","data-comment-target":""}, el("p",{text:b.x})));
+    else if (b.t==="list") out.push(el("div",{class:"blk","data-comment-target":""}, el("ul",{}, (b.items||[]).map(x=>el("li",{text:String(x)})))));
+    else if (b.t==="steps") out.push(el("div",{class:"blk","data-comment-target":""}, el("ol",{class:"steps"}, (b.items||[]).map(x=>el("li",{}, el("div",{}, x.b?el("b",{text:x.b+" "}):null, x.x||""))))));
+    else if (b.t==="calc") out.push(b.k==="school" ? renderSchoolCalc() : renderCalc());
+    else if (b.t==="src") out.push(el("div",{class:"blk"}, el("h3",{text:"Джерела"}), el("div",{class:"sources"}, (b.items||[]).map(([t,u,d])=>{ const su=safeUrl(u); return el("span",{}, t+" — ", su?el("a",{href:su,target:"_blank",rel:"noopener",text:su.replace(/^https:\/\//,"")}):"", d?" · "+d:""); }))));
+  });
+  return out;
+}
+function renderPost(p){
+  const art=el("article",{class:"sheet",id:"post-sheet"});
+  const head=el("div",{class:"head","data-comment-target":""},
+    el("div",{class:"no mono",text:`№ ${p.no||"—"}`}),
+    el("h2",{class:"title",text:p.title}),
+    metaRow(p),
+    el("p",{class:"lead",text:p.summary||""}),
+    el("div",{class:"row"}, voteBtn(p),
+      (PUB ? shareBtn(p) : el("button",{class:"btn",onclick:()=>openComments(art)},"Коментувати")),
+      S.admin ? el("a",{class:"btn",href:"#edit-"+p.id},"Редагувати") : null));
+  art.append(head, ...renderBlocks(p.blocks));
+  art.append(el("div",{class:"row"}, voteBtn(p), (PUB ? shareBtn(p) : el("button",{class:"btn",onclick:()=>openComments(art)},"Коментувати"))));
+  return el("div",{}, el("a",{class:"back",href:"#"},"← Усі пропозиції"), art, giveStrip());
+}
+
+/* ---------- calculator (values stay in this browser) ---------- */
+const CALC_DEF={warn:3,exit:30,speed:70,biz:7,peak:15,margin:50,cost:200000,state:0};
+const CALC_FIELDS=[["warn","Хвилин від тривоги до прильоту",0.5],["exit","Секунд, щоб вивести всіх на вулицю",5],["speed","Швидкість ходьби, м за хвилину",5],["biz","Закладів на одне укриття",1],["peak","Людей у кожному в пікову годину",1],["margin","Запас, %",5],["cost","Вартість одного місця, грн",1000],["state","Частка держави, %",5]];
+function loadCalc(){ try{ return {...CALC_DEF, ...(JSON.parse(localStorage.getItem("ukryttia-calc")||"{}")||{})}; }catch(e){ return {...CALC_DEF}; } }
+function saveCalc(v){ try{ localStorage.setItem("ukryttia-calc", JSON.stringify(v)); }catch(e){} }
+function renderCalc(){
+  const v=loadCalc();
+  const out=el("div",{class:"out","aria-live":"polite"});
+  const box=el("div",{class:"calc","data-comment-target":""},
+    el("div",{class:"grid"}, CALC_FIELDS.map(([k,l,step])=>el("label",{}, l, el("input",{class:"inp",type:"number",min:"0",step:String(step),id:"calc-"+k,value:String(v[k]),oninput:e=>{ const n=parseFloat(String(e.target.value).replace(",", ".")); v[k]=isFinite(n)?n:0; saveCalc(v); paint(); }})))),
+    out,
+    el("p",{class:"small muted",text:"Початкові значення: 3 хвилини і 15 людей — з голосового запису автора. 30 секунд і 70 м за хвилину — припущення. Вартість місця — нижня межа оцінки для підземного укриття на 500 людей (див. джерела). Змініть будь-яке число. Значення зберігаються лише у вашому браузері."}));
+  function paint(){
+    const biz=Math.max(1,Math.round(v.biz)), peak=Math.max(0,Math.round(v.peak)), st=Math.min(100,Math.max(0,v.state));
+    const walk=Math.max(0,v.warn*60-v.exit)/60, reach=walk*v.speed;
+    const people=biz*peak, cap=Math.ceil(people*(1+v.margin/100)), total=cap*v.cost, each=total*(1-st/100)/biz;
+    const tier=n=> n<=20?"укриття не обов'язкове (до 20 людей)": n<100?"укриття, безпечний простір або захищена кімната (21–99)":"готове укриття для всіх (100 і більше)";
+    const cmp= reach<300?"коротше за обидві межі в правилах (300 і 500 м)": reach<500?"між межами: в 500 м вкладається, у 300 м — ні":"довше за обидві межі в правилах";
+    out.textContent="";
+    out.append(
+      el("p",{class:"big",text:`${nf(cap)} місць · ${nf(each)} грн на заклад`}),
+      el("dl",{},
+        el("dt",{text:"Часу дійти"}), el("dd",{text:walk.toFixed(1).replace(".",",")+" хв"}),
+        el("dt",{text:"Скільки встигнуть пройти"}), el("dd",{text:"≈ "+nf(reach)+" м"}),
+        el("dt",{text:"Людей разом у піку"}), el("dd",{text:nf(people)}),
+        el("dt",{text:"Місць із запасом"}), el("dd",{text:nf(cap)}),
+        el("dt",{text:"Вартість разом"}), el("dd",{text:nf(total)+" грн"}),
+        el("dt",{text:"Платить держава"}), el("dd",{text:nf(st)+" %"}),
+        el("dt",{text:"Кожен заклад"}), el("dd",{text:nf(each)+" грн"})),
+      el("p",{class:"note",text:`Пішки встигнуть ≈ ${nf(reach)} м: це ${cmp}.`}),
+      el("p",{class:"note",text:`Один заклад (${peak} людей): ${tier(peak)}. Разом (${nf(people)} людей): ${tier(people)}.`}));
+  }
+  paint();
+  return box;
+}
+
+/* ---------- calculator: school + neighbourhood (values stay in this browser) ---------- */
+const SCALC_DEF={pupils:600,biz:7,day:6,eve:15,margin:10,cost:200000};
+const SCALC_FIELDS=[["pupils","Учнів і вчителів в одну зміну",10],["biz","Закладів поруч",1],["day","Людей у кожному вдень",1],["eve","Людей у кожному ввечері, у пік",1],["margin","Запас, %",5],["cost","Вартість одного місця, грн",1000]];
+function loadSCalc(){ try{ return {...SCALC_DEF, ...(JSON.parse(localStorage.getItem("shkola-calc")||"{}")||{})}; }catch(e){ return {...SCALC_DEF}; } }
+function saveSCalc(v){ try{ localStorage.setItem("shkola-calc", JSON.stringify(v)); }catch(e){} }
+function renderSchoolCalc(){
+  const v=loadSCalc();
+  const out=el("div",{class:"out","aria-live":"polite"});
+  const box=el("div",{class:"calc","data-comment-target":""},
+    el("div",{class:"grid"}, SCALC_FIELDS.map(([k,l,step])=>el("label",{}, l, el("input",{class:"inp",type:"number",min:"0",step:String(step),id:"scalc-"+k,value:String(v[k]),oninput:e=>{ const n=parseFloat(String(e.target.value).replace(",", ".")); v[k]=isFinite(n)?n:0; saveSCalc(v); paint(); }})))),
+    out,
+    el("p",{class:"small muted",text:"Початкові значення — приклад. Школа на 600 людей в одну зміну — припущення. 7 закладів по 15 людей увечері — як у пропозиції № 1; 6 людей удень — припущення. Вартість місця — як у пропозиції № 1. Змініть будь-яке число. Значення зберігаються лише у вашому браузері."}));
+  function paint(){
+    const m=Math.max(0,v.margin)/100, biz=Math.max(1,Math.round(v.biz)), S=Math.max(0,Math.round(v.pupils));
+    const Bd=biz*Math.max(0,Math.round(v.day)), Be=biz*Math.max(0,Math.round(v.eve));
+    const up=x=>Math.ceil(x*(1+m)-1e-9);
+    const schoolOnly=up(S), bizOwn=up(Math.max(Bd,Be)), sep=schoolOnly+bizOwn;
+    const shared=up(Math.max(S+Bd,Be)), extra=Math.max(0,shared-schoolOnly);
+    const save=(sep-shared)*v.cost, payBiz=extra*v.cost, perBiz=payBiz/biz, ownPerBiz=bizOwn*v.cost/biz;
+    out.textContent="";
+    out.append(
+      el("p",{class:"big",text:`${nf(shared)} місць разом · економія ${nf(save)} грн`}),
+      el("dl",{},
+        el("dt",{text:"Окремо: укриття школи"}), el("dd",{text:nf(schoolOnly)+" місць"}),
+        el("dt",{text:"Окремо: укриття кварталу"}), el("dd",{text:nf(bizOwn)+" місць"}),
+        el("dt",{text:"Окремо разом"}), el("dd",{text:nf(sep)+" місць"}),
+        el("dt",{text:"Спільне укриття"}), el("dd",{text:nf(shared)+" місць"}),
+        el("dt",{text:"Доросла зона (додаткові місця)"}), el("dd",{text:nf(extra)+" місць"}),
+        el("dt",{text:"Заклади платять разом"}), el("dd",{text:nf(payBiz)+" грн"}),
+        el("dt",{text:"Кожен заклад у спільному"}), el("dd",{text:nf(perBiz)+" грн"}),
+        el("dt",{text:"Кожен заклад у власному укритті кварталу"}), el("dd",{text:nf(ownPerBiz)+" грн"})),
+      el("p",{class:"note",text:`Людей удень: ${nf(S+Bd)}. У дитячій зоні ${nf(S)}, у дорослій ${nf(Bd)}.`}),
+      el("p",{class:"note",text: Be>S+Bd ? `Вечірній пік кварталу: ${nf(Be)}. Він більший за денний, тож укриття рахуємо на нього.` : `Вечірній пік кварталу: ${nf(Be)}. Він вміщується в місця школи.`}));
+  }
+  paint();
+  return box;
+}
+
+/* ---------- votes ---------- */
+async function toggleVote(id){
+  if (!db || !S.uid){ toast("Підтримка працює, коли ви увійшли в Claude і маєте доступ учасника."); return; }
+  const cur=(S.votes[S.uid]&&S.votes[S.uid].posts)||{};
+  const next={...cur,[id]:!cur[id]};
+  S.votes[S.uid]={posts:next}; render();
+  try{ await db.doc("votes/"+S.uid).set({posts:next, at:Date.now()}); }
+  catch(e){ S.votes[S.uid]={posts:cur}; render(); toast(e&&e.code==="invalid_argument"?"Підтримувати можуть учасники проєкту. Ви можете залишити коментар.":"Не вдалося зберегти. Спробуйте ще раз."); }
+}
+
+/* ---------- share (public edition) ---------- */
+function shareBtn(p){
+  return el("button",{class:"btn",type:"button",onclick:async()=>{
+    const url=location.origin+location.pathname+"#p-"+p.id;
+    try{ if (navigator.share){ await navigator.share({title:p.title, url}); return; } }catch(e){ if (e && e.name==="AbortError") return; }
+    try{ await navigator.clipboard.writeText(url); toast("Посилання скопійовано"); }catch(e){ toast(url); }
+  }},"Поділитися");
+}
+
+/* ---------- comments ---------- */
+async function openComments(target){
+  if (!comments){ toast("Коментарі доступні в Claude: увімкніть режим коментарів і клацніть потрібний абзац."); return; }
+  try{ const r=await comments.openComposer({element:target}); if(!r||!r.opened) toast("Клацніть ще раз, щоб відкрити коментар."); }
+  catch(e){ toast("Коментар зараз не відкривається."); }
+}
+
+/* ---------- support: official funds + the project's own jar ---------- */
+const FUNDS = [
+  {name:"Повернись живим", what:"Фонд допомоги війську. Техніка, навчання, ветерани.", url:"https://savelife.in.ua/"},
+  {name:"UNITED24", what:"Офіційна платформа збору коштів України. Оборона, медицина, відбудова.", url:"https://u24.gov.ua/"},
+  {name:"Фонд Сергія Притули", what:"Допомога Силам оборони і цивільним.", url:"https://prytulafoundation.org/"},
+  {name:"Госпітальєри", what:"Добровольчі парамедики. Евакуація поранених з передової.", url:"https://www.hospitallers.life/needs-hospitallers"},
+  {name:"Червоний Хрест України", what:"Гуманітарна допомога цивільним.", url:"https://redcross.org.ua/"}
+];
+const hostOf = u => { try{ return new URL(u).hostname.replace(/^www\./,""); }catch(e){ return ""; } };
+function fundCard(name, what, url, btnText, own){
+  return el("div",{class:"fund"+(own?" own":"")},
+    el("b",{text:name}),
+    el("span",{class:"what",text:what}),
+    el("span",{class:"dom",text:hostOf(url)}),
+    el("a",{class:"btn "+(own?"sun":"primary"),href:url,target:"_blank",rel:"noopener noreferrer","aria-label":`${btnText}: ${name}. Відкриється в новій вкладці.`}, btnText+" ↗"));
+}
+function renderGive(){
+  const jar=safeUrl(S.settings.jar);
+  const sec=el("section",{class:"panel give",id:"pidtrymaty","data-comment-target":""},
+    el("h2",{text:"Підтримати"}),
+    el("div",{class:"lines"},
+      el("p",{text:"Хочете допомогти вже сьогодні? Ось перевірені фонди."}),
+      el("p",{text:"Кнопки ведуть на їхні офіційні сайти. Гроші йдуть напряму фонду."}),
+      el("p",{text: jar ? "Сам проєкт збирає лише на свою роботу. Це остання картка." : "Сам цей сайт грошей не збирає."})));
+  const grid=el("div",{class:"funds"}, FUNDS.map(f=>fundCard(f.name,f.what,f.url,"Задонатити",false)));
+  if (jar) grid.append(fundCard(String(S.settings.jarLabel||"").trim()||"Проєкт «Краще для України»","Банка на роботу цього сайту.",jar,"Підтримати проєкт",true));
+  sec.append(grid,
+    el("p",{class:"safe",text:"Перевіряйте адресу в рядку браузера. Шахраї роблять схожі сайти з іншою адресою."}));
+  if (S.admin) sec.append(renderJarAdmin(jar));
+  return sec;
+}
+function renderJarAdmin(jar){
+  const msg=el("p",{class:"msg"});
+  const link=el("input",{class:"inp",id:"jar-link",type:"url",maxlength:"300",placeholder:"https://send.monobank.ua/jar/…",value:jar||""});
+  const label=el("input",{class:"inp",id:"jar-label",maxlength:"60",placeholder:"Проєкт «Краще для України»",value:String(S.settings.jarLabel||"")});
+  const save=async(clear)=>{
+    const u=clear?"":link.value.trim();
+    if (u && !/^https:\/\/\S+$/.test(u)){ msg.className="msg err"; msg.textContent="Потрібне посилання, що починається з https://"; return; }
+    if (!db){ msg.className="msg err"; msg.textContent="Збереження недоступне в цьому перегляді."; return; }
+    try{ await db.doc("site/settings").set({jar:u, jarLabel:clear?"":label.value.trim(), at:Date.now()}); toast(clear?"Банку прибрано":"Збережено"); }
+    catch(e){ msg.className="msg err"; msg.textContent="Не вдалося зберегти. Спробуйте ще раз."; }
+  };
+  return el("details",{class:"jar"},
+    el("summary",{text:jar?"Банка проєкту: змінити (бачите лише ви)":"Додати банку проєкту (бачите лише ви)"}),
+    el("form",{class:"form",onsubmit:e=>{ e.preventDefault(); save(false); }},
+      el("label",{for:"jar-link"},"Посилання на банку, тільки https", link),
+      el("label",{for:"jar-label"},"Назва на картці", label),
+      el("div",{class:"row"}, el("button",{class:"btn primary",type:"submit"},"Зберегти"),
+        jar ? el("button",{class:"btn",type:"button",onclick:()=>save(true)},"Прибрати банку") : null),
+      el("p",{class:"small muted",text:"Картка з'явиться для всіх останньою в списку фондів."}), msg));
+}
+function giveStrip(){
+  return el("aside",{class:"strip","aria-label":"Підтримати"},
+    el("p",{}, el("b",{text:"Допомогти можна вже сьогодні. "}), "Оберіть перевірений фонд."),
+    el("a",{class:"btn sun",href:"#pidtrymaty"},"Підтримати"));
+}
+
+/* ---------- suggest an idea ---------- */
+function renderSuggest(){
+  if (PUB){
+    const form=safeUrl(PUB.form);
+    return el("section",{class:"panel",id:"zaproponuvaty"},
+      el("h2",{text:"Запропонувати ідею"}),
+      el("div",{class:"lines"},
+        el("p",{text:"Опишіть одну проблему й одне рішення. Коротко, по кроках."}),
+        el("p",{text:"Форма відкриється в новій вкладці, у Google Формах."}),
+        el("p",{text:"Ідеї читає автор сайту. Найкращі стають пропозиціями тут."})),
+      form ? el("div",{class:"row"}, el("a",{class:"btn primary",href:form,target:"_blank",rel:"noopener noreferrer","aria-label":"Відкрити форму для ідеї. Відкриється в новій вкладці."},"Відкрити форму ↗")) : null);
+  }
+  const msg=el("p",{class:"msg"});
+  const f={ title:el("input",{class:"inp",id:"idea-title",maxlength:"120",placeholder:"Наприклад: Спільні укриття для бізнесу"}),
+            problem:el("textarea",{class:"inp",id:"idea-problem",maxlength:"1500",placeholder:"Що зараз не так? Кого це зачіпає?"}),
+            idea:el("textarea",{class:"inp",id:"idea-text",maxlength:"3000",placeholder:"Що змінити, по кроках. Хто це робить і звідки гроші?"}) };
+  try{ const d=JSON.parse(localStorage.getItem("idea-draft")||"{}")||{}; for(const k in f) if(d[k]) f[k].value=d[k]; }catch(e){}
+  const keep=()=>{ try{ localStorage.setItem("idea-draft", JSON.stringify({title:f.title.value,problem:f.problem.value,idea:f.idea.value})); }catch(e){} };
+  Object.values(f).forEach(x=>x.addEventListener("input",keep));
+  const send=el("button",{class:"btn primary",type:"submit"},"Надіслати ідею");
+  const form=el("form",{class:"form",onsubmit:async e=>{
+    e.preventDefault();
+    const it={title:f.title.value.trim(),problem:f.problem.value.trim(),idea:f.idea.value.trim(),at:Date.now()};
+    if (!it.title || !it.idea){ msg.className="msg err"; msg.textContent="Напишіть назву і саму пропозицію."; return; }
+    if (!db || !S.uid){ msg.className="msg err"; msg.textContent="Надсилати можна, коли ви увійшли в Claude і маєте доступ учасника. Або залиште ідею в коментарі."; return; }
+    send.disabled=true;
+    try{
+      const ref=db.doc("ideas/"+S.uid); const snap=await ref.get(); const items=(snap.exists&&Array.isArray(snap.data().items))?snap.data().items:[];
+      items.push(it); await ref.set({items, at:Date.now()});
+      S.myIdeas=items; for(const k in f) f[k].value=""; keep();
+      msg.className="msg ok"; msg.textContent="Надіслано. Ідея з'явиться в реєстрі після перегляду.";
+      render();
+    }catch(err){ msg.className="msg err"; msg.textContent= err&&err.code==="invalid_argument" ? "Надсилати можуть учасники проєкту. Залиште ідею в коментарі." : "Не вдалося надіслати. Спробуйте ще раз."; }
+    send.disabled=false;
+  }},
+    el("label",{for:"idea-title"},"Назва", f.title),
+    el("label",{for:"idea-problem"},"Проблема", f.problem),
+    el("label",{for:"idea-text"},"Пропозиція", f.idea),
+    el("div",{class:"row"}, send), msg);
+  const mine = S.myIdeas.length ? el("div",{}, el("p",{class:"label",text:"Ваші надіслані ідеї"}), S.myIdeas.slice().reverse().map(x=>el("div",{class:"idea"}, el("b",{text:x.title||"Без назви"}), el("span",{class:"small muted",text:new Date(x.at||0).toLocaleDateString("uk-UA")})))) : null;
+  return el("section",{class:"panel",id:"zaproponuvaty"},
+    el("h2",{text:"Запропонувати ідею"}),
+    el("p",{class:"muted small",text:"Опишіть одну проблему й одне рішення. Коротко, по кроках. Чернетка зберігається у вашому браузері, доки ви не надішлете."}),
+    form, mine);
+}
+
+/* ---------- admin: incoming ideas ---------- */
+function renderIdeasAdmin(){
+  const box=el("section",{class:"panel"}, el("h2",{text:"Надіслані ідеї"}), el("p",{class:"muted small",text:"Бачать лише власник і редактори."}));
+  const rows=[]; S.ideas.forEach(d=>(d.items||[]).forEach(it=>rows.push({...it, uid:d.uid})));
+  rows.sort((a,b)=>(b.at||0)-(a.at||0));
+  if (!rows.length) box.append(el("div",{class:"empty",text:"Поки що ніхто не надіслав ідею. Нові з'являться тут."}));
+  rows.forEach(r=>box.append(el("div",{class:"idea"},
+    el("b",{text:r.title||"Без назви"}),
+    el("span",{class:"small muted",text:`${S.names[r.uid]||"Учасник"} · ${new Date(r.at||0).toLocaleDateString("uk-UA")}`}),
+    r.problem?el("p",{class:"small",text:"Проблема: "+r.problem}):null,
+    el("p",{class:"small",text:"Пропозиція: "+(r.idea||"")}))));
+  return box;
+}
+
+/* ---------- admin: post editor ---------- */
+function blocksToText(blocks){
+  return (blocks||[]).map(b=>{
+    if (b.t==="h") return "## "+b.x;
+    if (b.t==="p") return b.x;
+    if (b.t==="list") return (b.items||[]).map(x=>"- "+x).join("\n");
+    if (b.t==="steps") return (b.items||[]).map((x,i)=>`${i+1}. ${x.b?"**"+x.b+"** ":""}${x.x||""}`).join("\n");
+    if (b.t==="calc") return b.k==="school" ? "[калькулятор школа і квартал]" : "[калькулятор укриттів]";
+    if (b.t==="src") return (b.items||[]).map(([t,u,d])=>`Джерело: ${t} | ${u} | ${d||""}`).join("\n");
+    return "";
+  }).join("\n\n");
+}
+function textToBlocks(txt){
+  return txt.replace(/\r/g,"").split(/\n\s*\n/).map(s=>s.trim()).filter(Boolean).map(chunk=>{
+    const lines=chunk.split("\n").map(l=>l.trim()).filter(Boolean);
+    if (lines.length===1 && /^##\s+/.test(lines[0])) return {t:"h", x:lines[0].replace(/^##\s+/,"")};
+    if (lines.length===1 && /^\[калькулятор школ/i.test(lines[0])) return {t:"calc", k:"school"};
+    if (lines.length===1 && /^\[калькулятор/i.test(lines[0])) return {t:"calc"};
+    if (lines.every(l=>/^Джерело:/i.test(l))) return {t:"src", items:lines.map(l=>{ const [t,u,d]=l.replace(/^Джерело:\s*/i,"").split("|").map(s=>s.trim()); return [t||"",u||"",d||""]; })};
+    if (lines.every(l=>/^-\s+/.test(l))) return {t:"list", items:lines.map(l=>l.replace(/^-\s+/,""))};
+    if (lines.every(l=>/^\d+[.)]\s+/.test(l))) return {t:"steps", items:lines.map(l=>{ const s=l.replace(/^\d+[.)]\s+/,""); const m=/^\*\*(.+?)\*\*\s*(.*)$/.exec(s); return m?{b:m[1],x:m[2]}:{x:s}; })};
+    return {t:"p", x:lines.join(" ")};
+  });
+}
+function renderEditor(p){
+  const isNew=!p, posts=allPosts();
+  const no=p?p.no:Math.max(0,...posts.map(x=>x.no||0))+1;
+  const f={ title:el("input",{class:"inp",id:"ed-title",maxlength:"140",value:p?p.title:""}),
+            topic:el("input",{class:"inp",id:"ed-topic",maxlength:"80",value:p?(p.topic||""):"",placeholder:"Напр.: Освіта · Громади"}),
+            status:el("select",{class:"inp",id:"ed-status"}, STATUSES.map(s=>el("option",{value:s,selected:(p?p.status:"Ідея")===s},s))),
+            date:el("input",{class:"inp",id:"ed-date",type:"date",value:p?(p.date||""):new Date().toISOString().slice(0,10)}),
+            summary:el("textarea",{class:"inp",id:"ed-summary",maxlength:"600"}),
+            body:el("textarea",{class:"inp",id:"ed-body",style:"min-height:320px"}) };
+  f.summary.value=p?(p.summary||""):""; f.body.value=p?blocksToText(p.blocks):"## Проблема\n\nОпишіть проблему.\n\n## Пропозиція\n\n1. **Перший крок.** Що саме зробити.\n2. **Другий крок.** Хто і звідки гроші.\n\n## Джерела\n\nДжерело: Назва | https://... | дата";
+  const msg=el("p",{class:"msg"});
+  const id=p?p.id:("p"+Date.now().toString(36));
+  const save=el("button",{class:"btn primary",type:"submit"}, isNew?"Опублікувати":"Зберегти");
+  const del=(!isNew && p.live) ? el("button",{class:"btn",type:"button",onclick:async()=>{
+    if (del.dataset.armed!=="1"){ del.dataset.armed="1"; del.textContent="Точно видалити? Натисніть ще раз"; return; }
+    try{ await db.doc("posts/"+id).set({deleted:true, at:Date.now()}); location.hash=""; toast("Видалено"); }catch(e){ msg.className="msg err"; msg.textContent="Не вдалося видалити."; }
+  }},"Видалити") : null;
+  const form=el("form",{class:"form",onsubmit:async e=>{
+    e.preventDefault();
+    const doc={title:f.title.value.trim(), topic:f.topic.value.trim(), status:f.status.value, date:f.date.value, summary:f.summary.value.trim(), blocks:textToBlocks(f.body.value), no, at:Date.now()};
+    if (!doc.title){ msg.className="msg err"; msg.textContent="Потрібна назва."; return; }
+    if (!db){ msg.className="msg err"; msg.textContent="Збереження недоступне в цьому перегляді."; return; }
+    save.disabled=true;
+    try{ await db.doc("posts/"+id).set(doc); toast(isNew?"Опубліковано":"Збережено"); location.hash="#p-"+id; }
+    catch(err){ msg.className="msg err"; msg.textContent= err&&err.code==="invalid_argument" ? "Писати пости можуть власник і редактори." : "Не вдалося зберегти. Спробуйте ще раз."; }
+    save.disabled=false;
+  }},
+    el("label",{for:"ed-title"},"Назва", f.title),
+    el("div",{class:"grid"}, el("label",{for:"ed-topic"},"Тема", f.topic), el("label",{for:"ed-status"},"Статус", f.status), el("label",{for:"ed-date"},"Дата", f.date)),
+    el("label",{for:"ed-summary"},"Коротко, 1–2 речення", f.summary),
+    el("label",{for:"ed-body"},"Текст", f.body),
+    el("p",{class:"small muted",text:"Порожній рядок розділяє блоки. «## » — підзаголовок. «- » — список. «1. **Крок.** текст» — кроки. «[калькулятор укриттів]» або «[калькулятор школа і квартал]» — калькулятор. «Джерело: назва | https://… | дата» — джерела."}),
+    el("div",{class:"row"}, save, el("a",{class:"btn",href:p?"#p-"+p.id:"#"},"Скасувати"), del), msg);
+  return el("div",{}, el("a",{class:"back",href:"#"},"← Усі пропозиції"),
+    el("section",{class:"sheet"}, el("h2",{class:"title",text:isNew?`Новий пост № ${no}`:`Редагувати № ${no}`}),
+      el("p",{class:"small muted",text: p&&p.seed ? "Зміни побачать усі, хто увійшов. Відвідувачі без входу бачать версію, вбудовану в сторінку, доки її не оновлять." : "Пост побачать усі, хто увійшов у Claude і відкрив сторінку."}), form));
+}
+
+/* ---------- boot ---------- */
+const ANCHORS=["pidtrymaty","zaproponuvaty"];
+function toAnchor(){ const h=location.hash.slice(1); const t=ANCHORS.includes(h) && document.getElementById(h); if (t) t.scrollIntoView({block:"start"}); return !!t; }
+window.addEventListener("hashchange", ()=>{ render(); if (!toAnchor()) window.scrollTo(0,0); });
+let pendingRender=false;
+const editing=()=>{ const a=document.activeElement, h=location.hash; return (a && $("#app").contains(a) && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)) || h==="#nova" || h.startsWith("#edit-"); };
+function liveRender(){ if (editing()){ pendingRender=true; return; } render(); }
+document.addEventListener("focusout", ()=>setTimeout(()=>{ if (pendingRender && !editing()){ pendingRender=false; render(); } },0));
+if (PUB){ const how=document.querySelector(".how"); if (how){ how.textContent=""; [["1","ЧИТАЙТЕ","Кожна пропозиція на одній сторінці."],["2","РАХУЙТЕ","Калькулятор у пропозиціях: змініть числа під себе."],["3","ДІЛІТЬСЯ","Кнопка «Поділитися» під кожною."],["4","ПРОПОНУЙТЕ","Свою ідею, через форму внизу."]].forEach(([n,b,t])=>how.append(el("div",{}, el("b",{}, el("i",{text:n}), b), t))); } }
+render(); toAnchor();
+(async()=>{
+  const cl=window.claude; if (PUB || !cl || typeof cl.use!=="function") return;
+  try{ comments = await cl.use("comments"); }catch(e){ comments=null; }
+  try{ user = await cl.use("user"); }catch(e){ user=null; }
+  try{ db = await cl.use("db"); }catch(e){ db=null; }
+  if (user){ try{ S.uid = await user.id(); }catch(e){} try{ S.admin = !!(await user.canEdit()); }catch(e){} }
+  if (!db){ render(); return; }
+  try{
+    db.collection("posts").onSnapshot(q=>{ const m={}; q.docs.forEach(d=>m[d.id]=d.data()); S.dbPosts=m; liveRender(); }, ()=>{});
+    db.doc("site/settings").onSnapshot(d=>{ S.settings=(d.exists && d.data()) || {}; liveRender(); }, ()=>{});
+    db.collection("votes").onSnapshot(q=>{ const m={}; q.docs.forEach(d=>m[d.id]=d.data()); S.votes=m; liveRender(); }, ()=>{});
+    if (S.uid) db.doc("ideas/"+S.uid).onSnapshot(d=>{ S.myIdeas=(d.exists&&Array.isArray(d.data().items))?d.data().items:[]; liveRender(); }, ()=>{});
+    if (S.admin) db.collection("ideas").onSnapshot(async q=>{
+      S.ideas=q.docs.map(d=>({uid:d.id, ...d.data()}));
+      const ids=[...new Set(S.ideas.map(x=>x.uid))];
+      if (ids.length && user && user.profiles){ try{ const ps=await user.profiles(ids); for(const i of ids){ S.names[i]=(ps[i]&&ps[i].name)||"Учасник"; } }catch(e){} }
+      liveRender();
+    }, ()=>{});
+  }catch(e){}
+  render();
+})();
+</script>
+</body>
+</html>
